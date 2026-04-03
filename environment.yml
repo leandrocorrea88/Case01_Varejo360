@@ -1,0 +1,7 @@
+name: people-analytics
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - pandas
+  - openpyxl
