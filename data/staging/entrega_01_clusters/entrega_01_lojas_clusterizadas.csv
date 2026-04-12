@@ -1,0 +1,61 @@
+id_loja,nome_loja,cidade_loja,uf_loja,id_regional,nome_regional,tipo_cidade,cluster_inicial,cluster_antes_ruido,flag_ruido,cluster
+1001,São Paulo 01,São Paulo,SP,101,Sudeste,Capital,M,P,False,P
+1002,São Paulo 02,São Paulo,SP,101,Sudeste,Capital,G,G,False,GG
+1003,São Paulo 03,São Paulo,SP,101,Sudeste,Capital,M,P,False,P
+1004,São Paulo 04,São Paulo,SP,101,Sudeste,Capital,M,P,False,P
+1005,Campinas 01,Campinas,SP,101,Sudeste,Não Capital,G,G,False,G
+1006,Campinas 02,Campinas,SP,101,Sudeste,Não Capital,P,P,False,P
+1007,Santos 01,Santos,SP,101,Sudeste,Não Capital,P,P,False,P
+1008,Santos 02,Santos,SP,101,Sudeste,Não Capital,P,P,False,P
+1009,São José dos Campos 01,São José dos Campos,SP,101,Sudeste,Não Capital,M,P,False,P
+1010,São José dos Campos 02,São José dos Campos,SP,101,Sudeste,Não Capital,M,P,False,P
+1011,Ribeirão Preto,Ribeirão Preto,SP,101,Sudeste,Não Capital,M,P,False,P
+1012,Campos do Jordão,Campos do Jordão,SP,101,Sudeste,Não Capital,P,P,False,P
+1013,Ubatuba,Ubatuba,SP,101,Sudeste,Não Capital,P,P,False,P
+1014,Belo Horizonte 01,Belo Horizonte,MG,101,Sudeste,Capital,M,P,False,P
+1015,Belo Horizonte 02,Belo Horizonte,MG,101,Sudeste,Capital,G,G,False,G
+1016,Belo Horizonte 03,Belo Horizonte,MG,101,Sudeste,Capital,GG,P,False,P
+1017,Belo Horizonte 04,Belo Horizonte,MG,101,Sudeste,Capital,G,G,False,G
+1018, Diamantina 01, Diamantina,MG,101,Sudeste,Não Capital,G,G,False,G
+1019, Diamantina 02, Diamantina,MG,101,Sudeste,Não Capital,P,P,False,P
+1020,Sabará,Sabará,MG,101,Sudeste,Não Capital,P,P,False,P
+1021,Monte Verde,Monte Verde,MG,101,Sudeste,Não Capital,P,P,False,P
+1022,Poços de Caldas,Poços de Caldas,MG,101,Sudeste,Não Capital,M,M,False,M
+1023,Rio de Janeiro 01,Rio de Janeiro,RJ,101,Sudeste,Capital,P,P,False,P
+1024,Rio de Janeiro 02,Rio de Janeiro,RJ,101,Sudeste,Capital,M,M,False,M
+1025,Macaé,Macaé,RJ,101,Sudeste,Não Capital,P,P,False,P
+1026,Niterói,Niterói,RJ,101,Sudeste,Não Capital,M,M,True,P
+1027,Salvador 01,Salvador,BA,102,Nordeste,Capital,G,G,False,G
+1028,Salvador 02,Salvador,BA,102,Nordeste,Capital,GG,G,False,G
+1029,Ilhéus,Ilhéus,BA,102,Nordeste,Não Capital,M,M,False,M
+1030,Cachoeira,Cachoeira,BA,102,Nordeste,Não Capital,P,P,False,P
+1031,Feira de Santana,Feira de Santana,BA,102,Nordeste,Não Capital,P,P,False,P
+1032,Curitiba 01,Curitiba,PR,103,Sul,Capital,P,P,False,P
+1033,Curitiba 02,Curitiba,PR,103,Sul,Capital,G,G,False,G
+1034,Londrina,Londrina,PR,103,Sul,Não Capital,M,M,False,M
+1035,Maringá,Maringá,PR,103,Sul,Não Capital,M,M,False,M
+1036,Porto Alegre,Porto Alegre,RS,103,Sul,Capital,GG,G,False,G
+1037,Canoas,Canoas,RS,103,Sul,Não Capital,M,M,False,M
+1038,Gramado,Gramado,RS,103,Sul,Não Capital,M,M,False,M
+1039,Recife,Recife,PE,102,Nordeste,Capital,GG,GG,False,GG
+1040,Porto de Galinhas,Porto de Galinhas,PE,102,Nordeste,Não Capital,P,P,True,M
+1041,Fortaleza,Fortaleza,CE,102,Nordeste,Capital,G,G,False,G
+1042,Jericoacoara,Jericoacoara,CE,102,Nordeste,Não Capital,P,P,False,P
+1043,Belém,Belém,PA,104,Norte,Capital,M,M,False,M
+1044,Marabá,Marabá,PA,104,Norte,Não Capital,M,M,False,M
+1045,Florianópolis,Florianópolis,SC,103,Sul,Capital,M,M,False,M
+1046,Balneário,Balneario Camboriu,SC,103,Sul,Não Capital,P,P,False,P
+1047,Goiânia,Goiânia,GO,105,Cento,Capital,G,G,False,G
+1048,Caldas Novas,Caldas Novas,GO,105,Cento,Não Capital,M,M,False,M
+1049,Anápolis,Anápolis,GO,105,Cento,Não Capital,P,P,False,P
+1050,São Luís,São Luís,MA,104,Norte,Capital,GG,GG,False,GG
+1051,Manaus,Manaus,AM,104,Norte,Capital,GG,GG,False,GG
+1052,João Pessoa,João Pessoa,PB,102,Nordeste,Capital,GG,GG,False,GG
+1053,Campina Grande,Campina Grande,PB,102,Nordeste,Não Capital,P,P,False,P
+1054,Vitória,Vitória,ES,101,Sudeste,Capital,M,M,False,M
+1055,Pedra Azul,Pedra Azul,ES,101,Sudeste,Não Capital,P,P,False,P
+1056,Cuiabá,Cuiabá,MT,105,Cento,Capital,M,M,False,M
+1057,Cáceres,Cáceres,MT,105,Cento,Não Capital,M,M,False,M
+1058,Campo Grande,Campo Grande,MS,105,Cento,Capital,G,G,False,G
+1059,Bonito,Bonito,MS,105,Cento,Não Capital,M,M,False,M
+1060,Aracaju,Aracaju,SE,102,Nordeste,Capital,GG,GG,True,G
