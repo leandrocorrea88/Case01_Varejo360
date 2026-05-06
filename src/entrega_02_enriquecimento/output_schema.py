@@ -19,6 +19,9 @@ OUTPUT_COLUMNS = [
     "estrutura_n5_colaborador",
     "sexo_colaborador",
     "nome_colaborador",
+    "dt_nascimento_colaborador",
+    "dt_admissao_colaborador",
+    "salario_base_colaborador",
 ]
 
 SEXO_VALUES = ("M", "F")

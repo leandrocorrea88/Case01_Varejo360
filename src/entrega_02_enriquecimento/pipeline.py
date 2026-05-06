@@ -17,25 +17,34 @@ def run(
 ) -> Path:
     """
     Executa o blueprint na ordem:
-    1) leitura da base de entrada
-    2) validação da entrada
-    3) carregamento de parâmetros
-    4) inicialização do gerador com seed
-    5) geração de sexo_colaborador
-    6) geração de nome_colaborador
-    7) validação final
-    8) geração da saída
+    1) leitura de d_colaboradores
+    2) leitura de d_cargos
+    3) leitura de d_lojas
+    4) validação da entrada
+    5) carregamento de parâmetros
+    6) inicialização do gerador com seed
+    7) geração de sexo_colaborador
+    8) geração de nome_colaborador
+    9) geração de dt_nascimento_colaborador
+    10) geração de dt_admissao_colaborador
+    11) geração de salario_base_colaborador
+    12) validação final
+    13) geração da saída
     """
-    root = root or generator.repo_root()
+    root = generator.repo_root() if root is None else Path(root).resolve()
 
     d_colaboradores, d_cargos = generator.load_input_colaboradores(root)
-    validations.validate_input_df(d_colaboradores, d_cargos)
+    validations.validate_d_lojas_workbook(root)
+    d_lojas = generator.load_input_lojas(root)
+    validations.validate_input_df(d_colaboradores, d_cargos, d_lojas)
 
     params = generator.load_params(root)
-    validations.validate_params(params)
+    validations.validate_params(params, d_cargos)
 
-    out, trace_df, params_used = generator.run_entrega(d_colaboradores.copy(), root)
-    validations.validate_output_df(out, d_colaboradores, trace_df, params_used)
+    out, trace_df, params_used = generator.run_entrega(
+        d_colaboradores.copy(), d_cargos.copy(), d_lojas.copy(), root
+    )
+    validations.validate_output_df(out, d_colaboradores, d_lojas, trace_df, params_used)
 
     out_dir = root / "data" / "staging" / "entrega_02_enriquecimento"
     out_dir.mkdir(parents=True, exist_ok=True)
